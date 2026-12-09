@@ -28,7 +28,7 @@ int hitungTotal(int jumlahTiket, int hargaSatuan)
 
 void cetakStrukTiket(int jumlah, int total, int bayar, int kembalian)
 {
-    cout << "---------------------------";
+    cout << "---------------------------"; 
     cout << "\nJumlah Tiket        : " << jumlah;
     cout << "\nTotal Biaya         : Rp " << total;
     cout << "\nUang Dibayarkan     : Rp " << bayar;
